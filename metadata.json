@@ -1,0 +1,6 @@
+{
+  "name": "AutoVente",
+  "description": "Plateforme d'annonces de vente de véhicules d'occasion avec comparateur et espace vendeur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
